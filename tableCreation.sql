@@ -6,4 +6,6 @@ CREATE TABLE emplyee (
   age INT,
   salary NUMERIC(10,2),
   department VARCHAR(50),
-  joining_date DATE DEFAULT CURRENT_DATE);
+  joining_date DATE DEFAULT CURRENT_DATE 
+
+);
